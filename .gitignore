@@ -10,3 +10,4 @@ tests/testthat/*.sif
 **/.DS_Store
 docs/
 rsconnect/
+shiny_logs.txt
