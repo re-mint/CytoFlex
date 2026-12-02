@@ -1,0 +1,29 @@
+Package: CytoFlex
+Type: Package
+Title: Integrates Directional Statistics With Cytoscape Network Topology To Analyze Protein Conformations
+Version: 0.1.0
+Authors@R: 
+    person("Babak Eric", "Jadidzadeh Comillas", email = "eric.jadidzadeh@mail.utoronto.ca", role = c("aut", "cre"))
+Description: Analyzes protein structural conformations by integrating directional 
+    and circular statistics with Cytoscape network graph data. Extracts phi and 
+    psi dihedral angles from protein structures, computes circular variance as a 
+    measure of flexibility, and correlates these angular metrics against network 
+    hub status (degree centrality) imported via the RCy3 REST API.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+LazyData: true
+Depends: R (>= 4.1.0)
+Imports: 
+    httr,
+    jsonlite,
+    circular,
+    ggplot2,
+    bio3d,
+    shiny
+Suggests: 
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr

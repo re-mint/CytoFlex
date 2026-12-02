@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+inst/doc
+/doc/
+/Meta/
+tests/testthat/*.sif
+.DS_Store
+**/.DS_Store
+docs/
