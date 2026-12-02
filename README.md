@@ -42,7 +42,7 @@ CytoFlex::runCytoFlexApp()
 
 ## Overview
 
-![](inst/extdata/yeast_perturbation.png)
+![](./yeast_perturbation.png)
 
 ``` r
 ls("package:CytoFlex")

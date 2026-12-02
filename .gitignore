@@ -9,3 +9,4 @@ tests/testthat/*.sif
 .DS_Store
 **/.DS_Store
 docs/
+rsconnect/
