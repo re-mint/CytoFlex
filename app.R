@@ -1,2 +1,0 @@
-library(CytoFlex)
-CytoFlex::runCytoFlexApp()
