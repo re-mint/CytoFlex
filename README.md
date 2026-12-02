@@ -30,7 +30,7 @@ You can install the development version of CytoFlex from
 ``` r
 install.packages("devtools")
 library("devtools")
-devtools::install_github("bcb410-2026/Eric_Jadidzadeh", build_vignettes = TRUE)
+devtools::install_github("re-mint/CytoFlex", build_vignettes = TRUE)
 library("CytoFlex")
 ```
 
